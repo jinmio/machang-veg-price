@@ -6,10 +6,10 @@ window.PRICE_DATA = {
     "title": "马厂老火锅 · 蔬菜实时报价",
     "subtitle": "南京仓蔬菜供应商 · 上海验收标准 · 多供应商比价",
     "quotePeriod": "2026年10月上半月",
-    "priceDate": "2026-12-22",
-    "liveDate": "2026-12-22",
+    "priceDate": "2026-12-23",
+    "liveDate": "2026-12-23",
     "liveCount": 15,
-    "generatedAt": "2026-12-22 07:50",
+    "generatedAt": "2026-12-23 07:42",
     "standardSource": "上海·聚垒蔬菜商品技术规格书",
     "standardVersion": "v1.0（2026-09-26）",
     "unitNote": "时价与报价单位均为「元/斤」；个别按包/袋/盒计价的品类（如菌菇、娃娃菜、鹌鹑蛋）其南京仓报价为包装价，与按斤时价不可直接比较，涨跌栏显示为「—」。",
@@ -306,7 +306,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 0.48,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -315,7 +315,7 @@ window.PRICE_DATA = {
       ],
       "delta": -70.0,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "market",
         "price": 0.48,
@@ -326,7 +326,7 @@ window.PRICE_DATA = {
         "label": "全国批发时价",
         "price": 0.48,
         "unit": "斤",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "url": "http://wdb.xinfadi.com.cn/index.html"
       }
     },
@@ -414,7 +414,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 2.65,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -423,7 +423,7 @@ window.PRICE_DATA = {
       ],
       "delta": -49.0,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "market",
         "price": 2.65,
@@ -434,7 +434,7 @@ window.PRICE_DATA = {
         "label": "全国批发时价",
         "price": 2.65,
         "unit": "斤",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "url": "http://wdb.xinfadi.com.cn/index.html"
       }
     },
@@ -522,7 +522,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 0.35,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -531,7 +531,7 @@ window.PRICE_DATA = {
       ],
       "delta": -75.0,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "market",
         "price": 0.35,
@@ -542,7 +542,7 @@ window.PRICE_DATA = {
         "label": "全国批发时价",
         "price": 0.35,
         "unit": "斤",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "url": "http://wdb.xinfadi.com.cn/index.html"
       }
     },
@@ -1004,7 +1004,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 1.25,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -1013,7 +1013,7 @@ window.PRICE_DATA = {
       ],
       "delta": -55.4,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "market",
         "price": 1.25,
@@ -1024,7 +1024,7 @@ window.PRICE_DATA = {
         "label": "全国批发时价",
         "price": 1.25,
         "unit": "斤",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "url": "http://wdb.xinfadi.com.cn/index.html"
       }
     },
@@ -1055,7 +1055,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 0.88,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -1064,7 +1064,7 @@ window.PRICE_DATA = {
       ],
       "delta": -26.7,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "market",
         "price": 0.88,
@@ -1075,7 +1075,7 @@ window.PRICE_DATA = {
         "label": "全国批发时价",
         "price": 0.88,
         "unit": "斤",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "url": "http://wdb.xinfadi.com.cn/index.html"
       }
     },
@@ -1215,18 +1215,18 @@ window.PRICE_DATA = {
         {
           "supplier": "market",
           "label": "全国批发时价",
-          "price": 6.0,
+          "price": 6.35,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
           "url": "http://wdb.xinfadi.com.cn/index.html"
         }
       ],
-      "delta": 87.5,
+      "delta": 98.4,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "nanjing",
         "price": 3.2,
@@ -1325,7 +1325,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 3.2,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -1334,7 +1334,7 @@ window.PRICE_DATA = {
       ],
       "delta": 28.0,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "nanjing",
         "price": 2.5,
@@ -1379,7 +1379,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 4.5,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -1388,7 +1388,7 @@ window.PRICE_DATA = {
       ],
       "delta": -25.0,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "market",
         "price": 4.5,
@@ -1399,7 +1399,7 @@ window.PRICE_DATA = {
         "label": "全国批发时价",
         "price": 4.5,
         "unit": "斤",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "url": "http://wdb.xinfadi.com.cn/index.html"
       }
     },
@@ -1431,18 +1431,18 @@ window.PRICE_DATA = {
         {
           "supplier": "market",
           "label": "全国批发时价",
-          "price": 9.5,
+          "price": 8.9,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
           "url": "http://wdb.xinfadi.com.cn/index.html"
         }
       ],
-      "delta": 26.7,
+      "delta": 18.7,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "nanjing",
         "price": 7.5,
@@ -1699,7 +1699,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 0.85,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -1708,7 +1708,7 @@ window.PRICE_DATA = {
       ],
       "delta": null,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": null,
       "featured": {
         "supplier": "nanjing",
@@ -1851,18 +1851,18 @@ window.PRICE_DATA = {
         {
           "supplier": "market",
           "label": "全国批发时价",
-          "price": 3.87,
+          "price": 4.03,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
           "url": "http://wdb.xinfadi.com.cn/index.html"
         }
       ],
-      "delta": 17.3,
+      "delta": 22.1,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "nanjing",
         "price": 3.3,
@@ -1902,18 +1902,18 @@ window.PRICE_DATA = {
         {
           "supplier": "market",
           "label": "全国批发时价",
-          "price": 4.15,
+          "price": 4.3,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
           "url": "http://wdb.xinfadi.com.cn/index.html"
         }
       ],
-      "delta": 107.5,
+      "delta": 115.0,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "nanjing",
         "price": 2.0,
@@ -2269,7 +2269,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 5.5,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -2278,7 +2278,7 @@ window.PRICE_DATA = {
       ],
       "delta": 1.9,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "nanjing",
         "price": 5.4,
@@ -2323,7 +2323,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 1.25,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -2332,7 +2332,7 @@ window.PRICE_DATA = {
       ],
       "delta": -62.1,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "market",
         "price": 1.25,
@@ -2343,7 +2343,7 @@ window.PRICE_DATA = {
         "label": "全国批发时价",
         "price": 1.25,
         "unit": "斤",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "url": "http://wdb.xinfadi.com.cn/index.html"
       }
     },
@@ -2374,7 +2374,7 @@ window.PRICE_DATA = {
           "label": "全国批发时价",
           "price": 4.5,
           "unit": "斤",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "note": "新发地",
           "isRef": false,
           "isLive": true,
@@ -2383,7 +2383,7 @@ window.PRICE_DATA = {
       ],
       "delta": -23.7,
       "marketLive": true,
-      "marketNote": "新发地 2026-12-22",
+      "marketNote": "新发地 2026-12-23",
       "best": {
         "supplier": "market",
         "price": 4.5,
@@ -2394,7 +2394,7 @@ window.PRICE_DATA = {
         "label": "全国批发时价",
         "price": 4.5,
         "unit": "斤",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "url": "http://wdb.xinfadi.com.cn/index.html"
       }
     }
